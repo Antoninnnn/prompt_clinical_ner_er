@@ -1,0 +1,5 @@
+outputs/
+.cache/
+*.log
+run.pid
+.DS_Store
